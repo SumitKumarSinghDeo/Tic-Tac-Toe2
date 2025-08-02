@@ -1,0 +1,10 @@
+{
+  "name": "Tic Tac Toe Dev",
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "tic-tac-toe",
+  "workspaceFolder": "/app",
+  "extensions": [
+    "ms-azuretools.vscode-docker",
+    "ms-kubernetes-tools.vscode-kubernetes-tools"
+  ]
+}

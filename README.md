@@ -1,6 +1,8 @@
-# <a href="#">Tic Tac Toe Game</a>
+# 🎮 Tic Tac Toe with Docker & Kubernetes
 
-This project is a simple implementation of the classic game Tic Tac Toe.
+A React Tic Tac Toe app running in Docker and Kubernetes.
 
-## <a href="https://react.dev/" target="_blank">React.js</a> + <a href="https://vitejs.dev/" target="_blank">Vite.js</a>
-
+## 🚀 Run with Docker
+```bash
+docker build -t tic-tac-toe .
+docker run -p 8080:80 tic-tac-toe
